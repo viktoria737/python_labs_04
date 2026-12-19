@@ -1,0 +1,15 @@
+.idea/
+
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+
+benchmark_results.csv
+
+.pytest_cache/
+
+*.egg-info/
+dist/
+build/
